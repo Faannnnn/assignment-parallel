@@ -1,0 +1,121 @@
+{
+  "dos": {
+    "operations": {
+      "ping": {
+        "runs": 100,
+        "avg_ms": 0.307,
+        "min_ms": 0.1311,
+        "max_ms": 0.6194
+      },
+      "listFacilities": {
+        "runs": 100,
+        "avg_ms": 0.5652,
+        "min_ms": 0.2574,
+        "max_ms": 1.6604
+      },
+      "checkAvailability": {
+        "runs": 100,
+        "avg_ms": 0.6034,
+        "min_ms": 0.2383,
+        "max_ms": 6.1341
+      }
+    },
+    "server_stopped_exit_code": 2,
+    "server_stopped_detection_ms": 194.4
+  },
+  "dfs": {
+    "transfers": [
+      {
+        "label": "1 KB",
+        "bytes": 1024,
+        "reps": 5,
+        "upload_avg_ms": 15.259,
+        "download_avg_ms": 18.541,
+        "upload_mbps": 0.06,
+        "download_mbps": 0.05
+      },
+      {
+        "label": "100 KB",
+        "bytes": 102400,
+        "reps": 5,
+        "upload_avg_ms": 20.457,
+        "download_avg_ms": 27.108,
+        "upload_mbps": 4.77,
+        "download_mbps": 3.6
+      },
+      {
+        "label": "1 MB",
+        "bytes": 1048576,
+        "reps": 5,
+        "upload_avg_ms": 20.455,
+        "download_avg_ms": 21.557,
+        "upload_mbps": 48.89,
+        "download_mbps": 46.39
+      },
+      {
+        "label": "5 MB",
+        "bytes": 5242880,
+        "reps": 3,
+        "upload_avg_ms": 30.613,
+        "download_avg_ms": 35.464,
+        "upload_mbps": 163.33,
+        "download_mbps": 140.99
+      },
+      {
+        "label": "10 MB",
+        "bytes": 10485760,
+        "reps": 3,
+        "upload_avg_ms": 42.144,
+        "download_avg_ms": 48.6,
+        "upload_mbps": 237.28,
+        "download_mbps": 205.76
+      }
+    ],
+    "server_stopped_error_code": "SERVER_UNAVAILABLE",
+    "server_stopped_detection_ms": 2013.8
+  },
+  "dwbs": {
+    "operations": {
+      "GET /resources": {
+        "runs": 100,
+        "avg_ms": 1.5352,
+        "min_ms": 1.0575,
+        "max_ms": 4.2234,
+        "p95_ms": 2.3999
+      },
+      "GET /resources/LAB-101": {
+        "runs": 100,
+        "avg_ms": 1.4558,
+        "min_ms": 1.059,
+        "max_ms": 2.6852,
+        "p95_ms": 2.0671
+      },
+      "POST /reservations": {
+        "runs": 100,
+        "avg_ms": 2.104,
+        "min_ms": 1.4557,
+        "max_ms": 15.7093,
+        "p95_ms": 2.8508
+      }
+    },
+    "server_stopped_exception": "ConnectTimeout",
+    "server_stopped_detection_ms": 2012.94
+  },
+  "code_metrics": {
+    "DOS (Java RMI)": {
+      "files": 9,
+      "total_lines": 887,
+      "code_lines": 700
+    },
+    "DFS (TCP Sockets)": {
+      "files": 4,
+      "total_lines": 753,
+      "code_lines": 650
+    },
+    "DWBS (FastAPI REST)": {
+      "files": 2,
+      "total_lines": 406,
+      "code_lines": 335
+    }
+  }
+}

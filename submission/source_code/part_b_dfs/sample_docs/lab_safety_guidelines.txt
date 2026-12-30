@@ -1,0 +1,8 @@
+DCRMS Campus Document Repository - LAB-101
+Document Title: Distributed Systems Lab Safety & Access Guidelines
+Resource ID: LAB-101 (Block A, Level 1)
+
+1. Students must reserve a workstation slot via DCRMS before entering LAB-101.
+2. Keep server racks clear and do not unplug network patch cables.
+3. Log out of all SSH and RMI test sessions after lab completion.
+4. Report hardware faults to the lab technician via DCRMS Portal.

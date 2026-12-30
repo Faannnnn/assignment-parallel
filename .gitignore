@@ -1,0 +1,19 @@
+# Compiled Java classes (rebuild via part_a_dos/compile.bat or javac)
+submission/source_code/part_a_dos/out/
+*.class
+
+# Python bytecode & runtime artifacts
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+
+# DFS runtime storage / demo output directories
+submission/source_code/part_b_dfs/server_storage/
+submission/source_code/part_b_dfs/demo_client_b_downloads/
+
+# Intermediate HTML build artifacts
+process/doc_builders/build/
+
+# Temporary Word lock files & packaged submission zips
+~$*.docx
+*.zip

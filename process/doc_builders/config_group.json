@@ -1,0 +1,50 @@
+{
+  "course_code": "KK34302",
+  "course_name": "Parallel Programming and Distributed Systems",
+  "assignment_title": "Group Assignment 2: Design and Implementation of an Integrated Distributed Campus Resource Management System (DCRMS)",
+  "group_no": "[GroupNo]",
+  "date": "2026-12-30",
+  "youtube_url": "https://youtu.be/REPLACE_WITH_UNLISTED_VIDEO_ID",
+  "members": [
+    {
+      "name": "[Member 1 Name]",
+      "matric": "[Matric No 1]",
+      "role": "Lead Architect & Part A (DOS - Java RMI)",
+      "contribution_pct": "25%",
+      "modules": "Remote interface design, RMI server & registry setup, Serializable DTOs, RMI client & exception handling",
+      "challenge": "Ensuring thread-safe concurrent reservation state and handling Java RMI connection/stub failures cleanly when the registry or server stops.",
+      "solution": "Used ConcurrentHashMap with synchronized slot-booking guards and caught RemoteException/NotBoundException with clear diagnostic messages and retry hints.",
+      "lesson": "Location transparency in DOS simplifies remote method invocation syntax, but network latency and partial failures must still be explicitly handled."
+    },
+    {
+      "name": "[Member 2 Name]",
+      "matric": "[Matric No 2]",
+      "role": "Part B (DFS - TCP Sockets Document Repository)",
+      "contribution_pct": "25%",
+      "modules": "Custom binary framing protocol, multi-threaded TCP file server, client upload/download/listing CLI, SHA-256 integrity checks",
+      "challenge": "Preventing TCP stream fragmentation/boundary issues when mixing JSON control metadata and arbitrary binary file bytes over a single socket.",
+      "solution": "Implemented a 4-byte big-endian length-prefixed JSON header followed by exact byte-count chunked streaming (64 KB chunks) and SHA-256 verification.",
+      "lesson": "Raw TCP sockets provide high throughput and low framing overhead, at the cost of manually implementing framing, routing, and path-traversal security."
+    },
+    {
+      "name": "[Member 3 Name]",
+      "matric": "[Matric No 3]",
+      "role": "Part C (DWBS - FastAPI RESTful Resource Service)",
+      "contribution_pct": "25%",
+      "modules": "FastAPI REST endpoints, Pydantic validation models, stateless HTTP/JSON handlers, API consumer client & status code handling",
+      "challenge": "Enforcing strict stateless communication while maintaining consistent HTTP semantics (200, 201, 404, 409, 422) for invalid or conflicting requests.",
+      "solution": "Designed self-contained JSON request/response payloads with explicit HTTPException mappings, request correlation headers, and OpenAPI schema validation.",
+      "lesson": "REST over HTTP/JSON significantly reduces client-server coupling and boilerplate through standardized verbs, status codes, and auto-generated docs."
+    },
+    {
+      "name": "[Member 4 Name]",
+      "matric": "[Matric No 4]",
+      "role": "Part D & E (Testing, Benchmarking, Report & Video)",
+      "contribution_pct": "25%",
+      "modules": "Automated integration & fault-tolerance test suite, latency/throughput benchmarks, comparative charts, Technical Report, Slides & Video script",
+      "challenge": "Comparing fundamentally different operations (RPC calls, multi-MB file transfers, JSON API calls) fairly without misleading raw latency comparisons.",
+      "solution": "Measured payload sizes alongside latency and throughput, normalized communication overhead explanations, and executed uniform server-shutdown fault tests.",
+      "lesson": "Empirical measurement reveals real protocol trade-offs—TCP sockets excel at large payloads, while REST and RMI optimize structured RPC and interoperability."
+    }
+  ]
+}

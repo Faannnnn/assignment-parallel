@@ -1,0 +1,7 @@
+DCRMS Campus Document Repository - EQP-401
+Document Title: Campus GPU Research Cluster Standard Operating Procedure
+Resource ID: EQP-401 (Data Center, Level 4)
+
+1. Maximum single reservation window: 4 hours per student group.
+2. Upload benchmark datasets only to designated scratch directories.
+3. Monitor GPU memory utilization and clean temporary checkpoints.
